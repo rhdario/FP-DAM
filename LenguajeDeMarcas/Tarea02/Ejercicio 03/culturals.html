@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <!-- Metadatos básicos y configuración de la vista para dispositivos -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pàgina de béns culturals del Patrimoni de la Humanitat a Espanya."
+    />
+
+    <!-- Título de la pestaña y enlace al favicon -->
+    <title>Béns Culturals - Patrimoni de la Humanitat a Espanya</title>
+    <link rel="icon" href="imatges/culturals.png" type="image/png" />
+
+    <!-- Enlace al archivo de estilos externo compartido -->
+    <link rel="stylesheet" href="css/estil.css" />
+  </head>
+  <body>
+    <!-- Cabecera del sitio con el título principal -->
+    <header>
+      <h1>Patrimoni de la Humanitat a Espanya</h1>
+
+      <!-- Barra de navegación principal -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Inici</a></li>
+          <!-- Enlace marcado como página actual para accesibilidad -->
+          <li>
+            <a href="culturals.html" aria-current="page">Béns Culturals</a>
+          </li>
+          <li><a href="naturals.html">Béns Naturals</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main>
+      <section>
+        <!-- Título de la sección arreglado porque lo marco como warning el validador -->
+        <h2>Béns Culturals</h2>
+        <!-- Sección para la tabla de bienes culturales -->
+        <table>
+          <caption>
+            Béns Culturals
+          </caption>
+          <thead>
+            <tr>
+              <th>Nom</th>
+              <th>Comunitat</th>
+              <th>Any de declaració</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Coves d'Altamira</td>
+              <td>Cantàbria</td>
+              <td>1985</td>
+            </tr>
+            <tr>
+              <td>Alhambra de Granada</td>
+              <td>Andalusia</td>
+              <td>1984</td>
+            </tr>
+            <tr>
+              <td>Camí de Santiago</td>
+              <td>Galícia</td>
+              <td>1993</td>
+            </tr>
+            <tr>
+              <td>Barri Gòtic</td>
+              <td>Catalunya</td>
+              <td>1984</td>
+            </tr>
+            <tr>
+              <td>Llotja de la Seda</td>
+              <td>País Valencià</td>
+              <td>1996</td>
+            </tr>
+            <tr>
+              <td>Ruta de la Plata</td>
+              <td>Diverses CCAA</td>
+              <td>Pendent</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <!-- Nota al pie de la tabla (inventada, ya que el enunciado no la trae) -->
+              <td colspan="3">Total: 6 béns culturals</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+
+    <!-- Pie de página con información de copyright -->
+    <footer>
+      <p>&copy; 2025 - Tasca 2. Tots els drets reservats.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+/*
+  Aunque el enunciado no lo pide, agregué algunas propiedades para que la
+  página quedara mejor presentada. Usé box-sizing para que el padding no
+  agrande los elementos, flex-wrap para que la cabecera y el pie ocupen toda
+  la fila, y gap y list-style-type en el menú para que quede en horizontal y
+  separado. También usé margin, padding y text-decoration en varios elementos.
+*/
+
+/* Ajuste general: el relleno no se suma al ancho de los elementos */
+* {
+  box-sizing: border-box;
+}
+
+/* Página: contenedor flex; la cabecera y el pie ocupan una fila y main y aside comparten la siguiente */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-between;
+}
+
+/* Cabecera: título a la izquierda y menú a la derecha */
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 10px;
+  text-align: left;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Menú: enlaces en horizontal, sin viñetas, con espacio entre ellos y cambio de color al pasar el ratón */
+nav {
+  padding: 10px;
+}
+
+nav a:hover {
+  color: #27ae60;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+/* Listas y enlaces en general */
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Contenido principal: ocupa el 70% del ancho */
+main {
+  padding: 20px;
+  width: 70%;
+}
+
+/* Artículos: fondo blanco, borde izquierdo verde y sombra suave */
+article {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: white;
+  border-left: 4px solid #27ae60;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Barra lateral: 28% del ancho, fondo gris claro, título verde oscuro y puntos de lista verdes */
+aside {
+  background-color: #ecf0f1;
+  padding: 20px;
+  width: 28%;
+}
+
+aside li::marker {
+  color: #27ae60;
+}
+
+aside h2 {
+  margin-top: 0;
+  color: #065125;
+}
+
+/* Pie de página: centrado, fondo oscuro y texto gris claro */
+footer {
+  background-color: #2c3e50;
+  color: rgb(192, 192, 192);
+  text-align: center;
+  padding: 10px;
+  width: 100%;
+}
